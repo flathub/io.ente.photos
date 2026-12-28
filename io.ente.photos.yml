@@ -38,8 +38,8 @@ modules:
     sources:
       - type: file
         only-arches: [x86_64]
-        url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-amd64.deb
-        sha256: 0c25b54eb668aea5b52cdaf81b88ff32df9568156a62c3c00c109e30645e9ba1
+        url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.1/ente-2.0.1-amd64.deb
+        sha256: 2d61d78a1b11a36bf10721ca817d0aeeea5ca263cded705b155fa03188d1fd94
         dest-filename: ente.deb
         x-checker-data:
           type: json
@@ -49,8 +49,8 @@ modules:
             + $version + "/ente-" + $version + "-amd64.deb"'
       - type: file
         only-arches: [aarch64]
-        url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-arm64.deb
-        sha256: 16a76769cf9a9d2254a9a8118a4caded67c61dbffa805404913c206c274909ba
+        url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.1/ente-2.0.1-arm64.deb
+        sha256: d112d162482415ca9a965036fdeed2ba18fe80a0b468747c9749af098d5c1c66
         dest-filename: ente.deb
         x-checker-data:
           type: json
